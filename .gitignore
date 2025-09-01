@@ -1,0 +1,11 @@
+# Ignore the virtual environment
+.venv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore any other temporary files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
